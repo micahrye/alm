@@ -189,14 +189,6 @@
   to = "/design-center/"
   status = 301
 
-# Same-origin form endpoint. The function also declares config.path; this
-# rewrite is a fallback if the function path is not registered.
-[[redirects]]
-  from = "/api/inquiry"
-  to = "/.netlify/functions/inquiry"
-  status = 200
-  force = true
-
 # ---------------------------------------------------------------------------
 # Headers
 # ---------------------------------------------------------------------------
