@@ -52,10 +52,12 @@ when moving content around; change the copy, not the asset key.
 
 ## Media pipeline
 
-Source assets live in `initial/ALM-website-working-copy/site/out/assets/` and are
-never copied wholesale. `scripts/prepare-media.mjs`:
+Source assets live in `ALM-website-working-copy/site/out/assets/`. The script
+looks for that folder at `initial/` inside the project, then `../initial/` beside
+it, and honors `ALM_LEGACY_DIR` as an override. Assets are never copied
+wholesale. `scripts/prepare-media.mjs`:
 
-1. Scans all legacy pages and generated content for `/_blob/<id>` references.
+1. Scans legacy pages, generated content, and app/component code for asset IDs.
 2. Writes `public/media/<id>-400.webp`, `-800.webp`, `-1600.webp` (capped at the
    original width) plus a 24 px blur placeholder.
 3. Compresses each referenced MP4 to 720p H.264 (no audio) and writes a WebP
@@ -65,6 +67,12 @@ never copied wholesale. `scripts/prepare-media.mjs`:
 
 The custom `next/image` loader picks the smallest available variant at or above
 the requested width. No Netlify Image CDN or on-demand transform is required.
+
+If the legacy folder is absent (e.g. a fresh clone that only ships committed
+media), `npm run build` still succeeds: the `--check` step validates the
+committed `content/media.json` + `public/media` and skips regeneration. A full
+`npm run media` without the legacy folder exits with a clear error instead of
+emptying the manifest.
 
 ## Form
 

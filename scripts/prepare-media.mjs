@@ -12,9 +12,20 @@ import ffmpeg from "ffmpeg-static";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.dirname(here);
-const legacy = path.join(root, "initial/ALM-website-working-copy");
-const assets = path.join(legacy, "site/out/assets");
-const pagesDir = path.join(legacy, "pages");
+
+// The legacy source tree may live inside the project (initial/) or beside it
+// (../initial/). ALM_LEGACY_DIR overrides both. When it is absent entirely we
+// can still validate committed media in --check mode, but cannot regenerate.
+const legacyCandidates = [
+  process.env.ALM_LEGACY_DIR,
+  path.join(root, "initial/ALM-website-working-copy"),
+  path.join(root, "../initial/ALM-website-working-copy"),
+].filter(Boolean);
+const legacy =
+  legacyCandidates.find((p) => fs.existsSync(path.join(p, "site/out/assets"))) ??
+  null;
+const assets = legacy ? path.join(legacy, "site/out/assets") : null;
+const pagesDir = legacy ? path.join(legacy, "pages") : null;
 const outDir = path.join(root, "public/media");
 const manifestPath = path.join(root, "content/media.json");
 
@@ -34,20 +45,37 @@ function collect(text) {
   }
 }
 
-for (const file of fs.readdirSync(pagesDir)) {
-  if (file.endsWith(".dc.html")) {
-    collect(fs.readFileSync(path.join(pagesDir, file), "utf8"));
+function collectBareIds(text) {
+  for (const m of text.matchAll(/\b([0-9a-f]{32})\b/g)) ids.add(m[1]);
+}
+
+if (pagesDir && fs.existsSync(pagesDir)) {
+  for (const file of fs.readdirSync(pagesDir)) {
+    if (file.endsWith(".dc.html")) {
+      collect(fs.readFileSync(path.join(pagesDir, file), "utf8"));
+    }
   }
 }
 for (const file of ["home.generated.json", "projects.generated.json"]) {
   const p = path.join(root, "content", file);
   if (fs.existsSync(p)) collect(fs.readFileSync(p, "utf8"));
 }
-// content/site.ts references assets by bare 32-hex ID rather than /_blob/ URLs.
-const siteFile = path.join(root, "content", "site.ts");
-if (fs.existsSync(siteFile)) {
-  const text = fs.readFileSync(siteFile, "utf8");
-  for (const m of text.matchAll(/\b([0-9a-f]{32})\b/g)) ids.add(m[1]);
+// App code and content/site.ts reference assets by bare 32-hex ID rather than
+// /_blob/ URLs. Scanning them keeps the referenced-id set complete even when
+// the legacy pages are not available.
+for (const dir of ["app", "components", "content"]) {
+  const base = path.join(root, dir);
+  if (!fs.existsSync(base)) continue;
+  const walk = (d) => {
+    for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, entry.name);
+      if (entry.isDirectory()) walk(p);
+      else if (/\.(tsx?|json)$/.test(entry.name)) {
+        collectBareIds(fs.readFileSync(p, "utf8"));
+      }
+    }
+  };
+  walk(base);
 }
 for (const file of ["home.generated.json", "projects.generated.json"]) {
   const p = path.join(root, "content", file);
@@ -82,10 +110,20 @@ if (checkOnly && fs.existsSync(manifestPath)) {
   console.log(`media: ${missing.length} new or missing entries; rebuilding`);
 }
 
+if (!legacy) {
+  console.error(
+    "media: legacy source assets not found. Looked in:\n  " +
+      legacyCandidates.join("\n  ") +
+      "\nSet ALM_LEGACY_DIR to the ALM-website-working-copy folder to regenerate media.",
+  );
+  process.exit(1);
+}
+
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
 function sourceFor(id) {
+  if (!assets) return null;
   for (const ext of [".jpg", ".jpeg", ".png", ".mp4"]) {
     const p = path.join(assets, id + ext);
     if (fs.existsSync(p)) return p;
