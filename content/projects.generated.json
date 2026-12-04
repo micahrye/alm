@@ -1,0 +1,1366 @@
+[
+  {
+    "key": "walton",
+    "path": "/projects/walton-escondido/",
+    "title": "Backyard Retaining Wall & Corten Water Feature in Escondido | Walton Project",
+    "description": "An overtaken slope removed, a curved stone retaining wall, a sourced corten water feature and full lighting. A backyard design-build in Escondido by Advanced Landscape Management Inc.",
+    "h1": "The Walton Project",
+    "hero": {
+      "type": "image",
+      "id": "19585c585ff09d557a7759975931d9dd",
+      "posterId": null,
+      "alt": "Finished backyard with corten water feature, turf and curved block retaining wall"
+    },
+    "kicker": "FEATURED PROJECT · THE WALTON PROJECT · ESCONDIDO",
+    "headline": "From bare dirt to backyard retreat.",
+    "meta": {
+      "PROPERTY": "Rear yard rebuild",
+      "SCOPE": "Slope removal, retaining wall & full design-build",
+      "SIGNATURE FEATURE": "Corten water feature",
+      "LOCATION": "Escondido",
+      "DESIGN": "John Barlow"
+    },
+    "story": "A slope had swallowed most of the yard. We took it out, built a curved stone wall and gave Kevin and Denise the backyard they never had, centered on the corten water feature Denise wanted.",
+    "scope": [
+      "Slope removal & regrading",
+      "Curved continuous stone retaining wall",
+      "Custom-sourced corten water feature",
+      "Full landscape lighting system",
+      "Drainage",
+      "Irrigation",
+      "Paver patios with charcoal borders",
+      "Artificial turf lawns",
+      "Planting, rock & boulder accents"
+    ],
+    "testimonial": null,
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "THE SITE",
+        "title": "Day one: bare dirt.",
+        "body": "We walked the lot with the homeowners and painted the plan right on the ground: turf, pavers, beds and walls.",
+        "media": [
+          {
+            "type": "image",
+            "id": "d0ca825e1a9fc994f079acd3d54f028f",
+            "alt": "Bare backyard with turf and paver areas marked in spray paint",
+            "caption": "BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "584203be3aefcc5bdf4ec2e66fd20268",
+            "alt": "Wide view of the bare backyard and slope",
+            "caption": "BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "beb7130b5b2a091e08ab85eea39a8113",
+            "alt": "Side yard marked for a paver walkway",
+            "caption": "BEFORE",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "THE DESIGN",
+        "title": "Every detail, approved in 3D.",
+        "body": "The homeowners walked through the finished yard on screen, day and night, before construction began.",
+        "media": [
+          {
+            "type": "image",
+            "id": "9144cd66bce175c981c2f357dcdc3149",
+            "alt": "3D rendering of the patio, curved wall, water feature and pergola at dusk",
+            "caption": "CONCEPT",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "3af9de9f9d44a103fa12c6ad44d91d80",
+            "alt": "3D rendering of the patio dining area and water feature",
+            "caption": "CONCEPT",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "c85a1634695ad70e75fa8c054529dffe",
+            "alt": "3D rendering of the front yard curved lawn and paver walk",
+            "caption": "CONCEPT",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "THE BUILD",
+        "title": "Built to match, detail for detail.",
+        "body": "A curved block wall tames the slope, one paver path flows through the yard, and the corten water feature anchors the view from the house.",
+        "media": [
+          {
+            "type": "video",
+            "id": "fada4b434a25510266bfb3c07a42f59c",
+            "alt": "Walk-around of the corten water feature",
+            "caption": "",
+            "posterId": "d5f18bd9ec262b42fc0be03bbff9dcfb"
+          },
+          {
+            "type": "image",
+            "id": "9fb3677c96dfda59fdd577b47d34e873",
+            "alt": "Paver patio, turf, water feature and raised tropical planting",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "0e6738e3f9c2ad38c386d78e76a31c16",
+            "alt": "Curved block retaining wall with cap above the patio and turf",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "112c06d753ad821a559715e87ae1cde4",
+            "alt": "Paver patio curving along the retaining wall",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "1e1a890c2c311a6b32cc64ddf0eb5141",
+            "alt": "Water feature framed by turf and the planted wall",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "5f99dc952856753fa677b36bfca50aff",
+            "alt": "Bird of paradise, lava rock, cobble and wall cap with a landscape light",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "685a551e38de1126da7c8435bbdb520e",
+            "alt": "Curved block wall and cobble bed leading back to the house and lawn",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "f508e4c6195c11eb8287df19cfdfceee",
+            "alt": "Paver patio, turf lawn and planted wall with palms",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "36e5d927c30c184b8968110897695b94",
+            "alt": "Side yard paver walk with lemon tree and planting beside the fence",
+            "caption": "COMPLETED",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "kicker": "CURB APPEAL",
+        "title": "The front, finished to match.",
+        "body": "The same pavers, borders and planting carry around to the street, so the house reads as one complete design.",
+        "media": [
+          {
+            "type": "image",
+            "id": "6e51df37f82cd414300df9b308280163",
+            "alt": "Front yard paver walk with charcoal border beside new turf",
+            "caption": "COMPLETED",
+            "posterId": null
+          }
+        ]
+      }
+    ],
+    "next": {
+      "path": "/projects/spala-escondido/",
+      "label": "THE SPALA PROJECT →"
+    }
+  },
+  {
+    "key": "spala",
+    "path": "/projects/spala-escondido/",
+    "title": "Pool & Backyard Design-Build in Escondido | Spala Project",
+    "description": "A resort pool, spa and backyard designed in 3D and built with our partners at Mission Pools in Escondido by Advanced Landscape Management Inc.",
+    "h1": "The Spala Project",
+    "hero": {
+      "type": "video",
+      "id": "8ab0e09db9dd8cbd66575dd28a44441d",
+      "posterId": "e7a7362e4ad9d116f91c81ec402db988",
+      "alt": "Drone footage of the finished pool and paver terraces"
+    },
+    "kicker": "FEATURED PROJECT · THE SPALA PROJECT · ESCONDIDO",
+    "headline": "Designed in 3D, built to match.",
+    "meta": {
+      "PROPERTY": "New-construction home",
+      "SCOPE": "Pool, terraces & full backyard",
+      "SIGNATURE FEATURE": "Large-format pavers with charcoal inlays",
+      "POOL PARTNER": "Mission Pools",
+      "LOCATION": "Escondido",
+      "DESIGN": "John Barlow"
+    },
+    "story": "An empty lot became a resort backyard: a sun-shelf pool, large-format paver terraces and room for lounging and fire, planned in 3D first. Built with Mission Pools.",
+    "scope": [
+      "New pool with sun shelf",
+      "Large-format paver terraces",
+      "Charcoal paver inlays & borders",
+      "Turf joints & lawn areas",
+      "Lounge, dining & fire areas",
+      "Landscape lighting",
+      "Grading & drainage",
+      "Irrigation & planting"
+    ],
+    "testimonial": null,
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "THE DESIGN",
+        "title": "A resort, imagined first.",
+        "body": "The approved 3D design: pool and spa, lounge pavilion, outdoor kitchen and dining, layered planting and evening light.",
+        "media": [
+          {
+            "type": "video",
+            "id": "8bda91e2a165f7471aae6b145d9cafb5",
+            "alt": "3D design walkthrough of the pool backyard at sunset",
+            "caption": "3D WALKTHROUGH · CONCEPT",
+            "posterId": "622282c76d9396ad2bdabf3c1b571383"
+          },
+          {
+            "type": "image",
+            "id": "e444c1c59256288582051297e061033c",
+            "alt": "3D rendering of the pool and terraces at sunset",
+            "caption": "CONCEPT",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "a6e045f699368e77a01d087a51a5d08a",
+            "alt": "Aerial 3D rendering of the full backyard",
+            "caption": "CONCEPT",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "d92889b570a808b85e0d2889813bcdcb",
+            "alt": "3D rendering from the covered lounge toward the pool",
+            "caption": "CONCEPT",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "c6fd027ab9d02a7f73a38440aaa6aa26",
+            "alt": "3D rendering of the side garden and fire lounge",
+            "caption": "CONCEPT",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "THE BUILD",
+        "title": "Layout, shell and stone.",
+        "body": "Layout chalked on site, the pool shell set and graded, then large-format pavers laid with a charcoal inlay.",
+        "media": [
+          {
+            "type": "image",
+            "id": "df85312e40fa62532ddd412947ec24ea",
+            "alt": "Drone view of the bare backyard with the layout chalked out",
+            "caption": "IN PROGRESS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "92d6f709e0915bcf1fc7e97639031a4a",
+            "alt": "Drone view of the new pool shell and grading",
+            "caption": "IN PROGRESS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "99f9c5017d0e728af19fb17b10a514ca",
+            "alt": "Large-format pavers with a charcoal band being installed",
+            "caption": "IN PROGRESS",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "COMPLETED",
+        "title": "Ready for summer.",
+        "body": "The finished backyard from above: the pool framed by large-format pavers, charcoal inlays and turf joints.",
+        "media": [
+          {
+            "type": "video",
+            "id": "211c0c2d93fb92f54f8a5fd9cfe144ff",
+            "alt": "Drone pass over the finished pool",
+            "caption": "COMPLETED",
+            "posterId": "f867035a3553f60eb268e2d5eab9f78c"
+          },
+          {
+            "type": "image",
+            "id": "b8fc3922f8eb60860bdbe1d9822ff849",
+            "alt": "Drone view of the finished pool and paver terraces",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "a5f3f1ee382c8ffdfdb2c35960e3ecf4",
+            "alt": "Drone view of the pool with sun-shelf loungers",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "0decd6bd802df09084ad573cad851ccc",
+            "alt": "Overhead view of the pool and paver grid beside the house",
+            "caption": "",
+            "posterId": null
+          }
+        ]
+      }
+    ],
+    "next": {
+      "path": "/projects/palmer-dixon-trail-escondido/",
+      "label": "THE PALMER PROJECT →"
+    }
+  },
+  {
+    "key": "palmer",
+    "path": "/projects/palmer-dixon-trail-escondido/",
+    "title": "Outdoor Kitchen & Angelus Paver Backyard on Dixon Trail, Escondido | Palmer Project",
+    "description": "A new-construction lot on Dixon Trail turned into a full outdoor living space: Angelus pavers, an outdoor kitchen, patio cover, lighting and a matching front yard.",
+    "h1": "The Palmer Project",
+    "hero": {
+      "type": "image",
+      "id": "cf3d3361b814f56e324cbcb428e15fc1",
+      "posterId": null,
+      "alt": "The Palmer outdoor kitchen at night under an aluminum patio cover with LED under-counter lighting"
+    },
+    "kicker": "FEATURED PROJECT · THE PALMER PROJECT · DIXON TRAIL, ESCONDIDO",
+    "headline": "Built for nights outside.",
+    "meta": {
+      "PROPERTY": "New-construction home",
+      "SCOPE": "Full front & backyard design-build",
+      "SIGNATURE FEATURE": "Outdoor kitchen & patio cover",
+      "PAVERS": "Angelus Paving Stones",
+      "LOCATION": "Dixon Trail, Escondido",
+      "DESIGN": "John Barlow"
+    },
+    "story": "A bare lot on Dixon Trail, now Angelus paver pads in turf, a porcelain-clad outdoor kitchen under a patio cover, a lounge pergola and layered lighting.",
+    "scope": [
+      "Angelus paver patios & pads",
+      "Bordered paver grid set in turf",
+      "Outdoor kitchen & grill island",
+      "Aluminum patio cover with fan",
+      "Lounge pergola",
+      "LED & landscape lighting",
+      "Curved artificial turf lawns",
+      "Drought-tolerant planting & rock",
+      "Front yard paver walk & turf"
+    ],
+    "testimonial": {
+      "quote": "Huge shoutout to Mike at Advanced Landscape and John Barlow. They were both so awesome to work with from start to finish, and the yard turned out absolutely amazing. We are so incredibly happy with how everything looks! Highly recommend them to anyone looking to transform their space.",
+      "who": "GARY P.",
+      "meta": "THE PALMER PROJECT · DIXON TRAIL, ESCONDIDO · INSTAGRAM"
+    },
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "THE PLAN",
+        "title": "Designed in 3D, marked on site.",
+        "body": "The approved 3D design, then the layout painted on the bare lot with the crew and homeowner on site.",
+        "media": [
+          {
+            "type": "video",
+            "id": "f6d5080ee8f3325efb2e2c945daeb8ca",
+            "alt": "3D design flythrough of the Palmer backyard",
+            "caption": "3D DESIGN FLYTHROUGH · RENDERING",
+            "posterId": "80a27d7b0830fe9b5ad27e6e708bede8"
+          },
+          {
+            "type": "image",
+            "id": "420ad6e6851b546c05b0a99926d8fd96",
+            "alt": "3D rendering of the backyard with patio cover, kitchen, paver grid, fire pit and spa",
+            "caption": "CONCEPT",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "79746b07f325af7a05e87223938f0eb3",
+            "alt": "Drone view of the bare lot with the paver grid and lawn marked in white paint",
+            "caption": "LAYOUT",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "THE BUILD",
+        "title": "Angelus pavers, laid by hand.",
+        "body": "Bordered Angelus paver pads set in a grid, then the kitchen island and patio cover going up.",
+        "media": [
+          {
+            "type": "image",
+            "id": "cb29ef0b546dd62d7e0e6e00ef121821",
+            "alt": "Bordered Angelus paver pads being installed in a grid behind the house",
+            "caption": "IN PROGRESS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "5ed92163b664019b8edb74ed246bbdc6",
+            "alt": "Crew installing the patio cover over the porcelain-clad kitchen island",
+            "caption": "IN PROGRESS",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "COMPLETED",
+        "title": "The backyard, day and night.",
+        "body": "The finished yard from above and at ground level, with the kitchen lit at night.",
+        "media": [
+          {
+            "type": "image",
+            "id": "7cb48bb0639050a65c86885d5880d122",
+            "alt": "Overhead drone view of the finished front and back yards",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "c8a69f9dbd90c7cc1a8a70b80bd29c00",
+            "alt": "Kitchen and patio cover at night from the paver patio",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "57cff57213a1c513fc4a0f5176f834c8",
+            "alt": "Kitchen island glowing at night with uplit palms and agave",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "e82d730e17d9dab70054ebe52e0e3096",
+            "alt": "The finished backyard by day with curved turf lawn, paver grid, kitchen and lounge pergola",
+            "caption": "COMPLETED",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "kicker": "CURB APPEAL",
+        "title": "The front, finished to match.",
+        "body": "A bordered Angelus paver walk, a curved turf lawn, palms and drought-tolerant planting.",
+        "media": [
+          {
+            "type": "image",
+            "id": "988253b66280cbd827bb3a7107ff5b1d",
+            "alt": "Front yard with curved turf lawn, bordered paver walk, palms and the Advanced Landscape sign",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "4d8919380384624646011f2dd0e18e4c",
+            "alt": "Front yard paver walk and turf beside the arched entry",
+            "caption": "COMPLETED",
+            "posterId": null
+          },
+          {
+            "type": "video",
+            "id": "aa893533df0df7fab04f3661f6d2c553",
+            "alt": "Walk along the finished front-yard paver path and turf",
+            "caption": "WALK THE FRONT",
+            "posterId": "c0f71efd6a20c926c09f8e0fb3e92a86"
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "kicker": "FROM ABOVE",
+        "title": "The build, by drone.",
+        "body": "From the first chalk lines on bare dirt to the paver grid going in, and the crew that built it.",
+        "media": [
+          {
+            "type": "video",
+            "id": "407c8fd362cb5710b2aac40b98577428",
+            "alt": "Drone pull-back over the chalked layout of the backyard",
+            "caption": "LAYOUT",
+            "posterId": "cec3ff98b387f7c9cb405eb09098b1c3"
+          },
+          {
+            "type": "video",
+            "id": "94a4d4ece8562f4bbe8c880bc32f72aa",
+            "alt": "Drone rising over the crew in the front yard",
+            "caption": "THE CREW",
+            "posterId": "59f13e80a126847bd45ceb77e4e3d59f"
+          }
+        ]
+      },
+      {
+        "num": "06",
+        "kicker": "THE PLANT PALETTE",
+        "title": "Chosen for texture & color.",
+        "body": "Sculptural succulents, silver and blue foliage and a few bold tropicals, chosen to thrive in North County sun with modest water.",
+        "media": []
+      }
+    ],
+    "next": {
+      "path": "/projects/gantz-valley-center/",
+      "label": "THE GANTZ PROJECT →"
+    }
+  },
+  {
+    "key": "gantz",
+    "path": "/projects/gantz-valley-center/",
+    "title": "Backyard Remodel with Outdoor Kitchen, Pizza Oven & Patio Covers in Valley Center | Gantz Project",
+    "description": "A complete rear-yard remodel: new drainage, Belgard pavers and seat walls, a California room, a freestanding pergola over a custom barbecue and pizza oven, and a native-planted slope.",
+    "h1": "The Gantz Project",
+    "hero": {
+      "type": "image",
+      "id": "43c7713592ecad7737823ab4ea2ed74b",
+      "posterId": null,
+      "alt": "The Gantz outdoor kitchen under the pergola: barbecue, pizza oven and stone-veneer island framed by the Valley Center view"
+    },
+    "kicker": "FEATURED PROJECT · THE GANTZ PROJECT · VALLEY CENTER",
+    "headline": "A full remodel, built for the view.",
+    "meta": {},
+    "story": "Overgrown, cracked and draining poorly. We took the whole backyard down to dirt and rebuilt it around outdoor living and the view.",
+    "scope": [
+      "Full demo of the cracked concrete",
+      "New drainage throughout",
+      "California room patio cover with media wall",
+      "Freestanding pergola over the barbecue",
+      "Custom barbecue island with pizza oven",
+      "Paver grade set to the new La Cantina doors",
+      "Seat walls with bullnose cap along the slope",
+      "Fire pit in matching wall block",
+      "Circular seating area for a future cigar lounge",
+      "Steep slope planted with natives and rosemary"
+    ],
+    "testimonial": null,
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "THE STARTING POINT",
+        "title": "A backyard that had to go.",
+        "body": "Mature planting covered the whole rear yard, over cracked concrete and poor drainage. Then the machines came in.",
+        "media": [
+          {
+            "type": "image",
+            "id": "db0213a3f73de89a4d3630a8d655a149",
+            "alt": "The rear yard before: gravel, overgrown planting and old concrete",
+            "caption": "BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "f7895a09929dddae5ae677ab640d56a6",
+            "alt": "Mini excavator clearing the old planting along the slope",
+            "caption": "DEMO",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "e371ff4beebd78b155c3980b9ab0f8d5",
+            "alt": "Excavator and Dingo clearing the rear yard",
+            "caption": "DEMO",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "aa64fdd5ec7cdfbf23ce95375de14bd0",
+            "alt": "Salvador hauling out a giant stump on the Dingo",
+            "caption": "THE BIG STUMP",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "THE BUILD",
+        "title": "From the ground up.",
+        "body": "All concrete out, new drainage in, then walls, pavers, the barbecue island and both patio covers.",
+        "media": [
+          {
+            "type": "image",
+            "id": "de7f3a5ce25d26cd9f17c39332df4c7f",
+            "alt": "Drone view of the build: new patio, walls and patio covers taking shape on the hillside",
+            "caption": "FROM ABOVE",
+            "posterId": null
+          },
+          {
+            "type": "video",
+            "id": "067d5befc8661119c65a6e4d9841c786",
+            "alt": "Walking the length of the curved Belgard Bel Air seat wall with bullnose cap along the slope",
+            "caption": "WALKING THE WALL",
+            "posterId": "50be151d3cfbbcc554dfc1a2346bc1cf"
+          },
+          {
+            "type": "image",
+            "id": "15f4763a56b111ae9d1ff1e1f0a37b54",
+            "alt": "Patio covers and stone veneer going up at the back of the house",
+            "caption": "PATIO COVERS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "c38faee6900b9e597cfafebf986a3000",
+            "alt": "Advanced Landscape Management Incorporated crew setting the stainless doors in the barbecue island",
+            "caption": "OUR CREW AT WORK",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "9fea8dc380bd4efe684c8cdbaecef2bb",
+            "alt": "Drone view of the finished pergola and barbecue island before the slope was planted",
+            "caption": "PERGOLA & ISLAND",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "THE FINISHED YARD",
+        "title": "Cook, gather and take in the view.",
+        "body": "A freestanding pergola over the barbecue and pizza oven, a fire pit in matching wall block, and seat walls that open onto the Valley Center view.",
+        "media": [
+          {
+            "type": "image",
+            "id": "b18017d0eeb666df977bbd647a718e81",
+            "alt": "The freestanding pergola framing the mountain view, with the barbecue island and seat walls",
+            "caption": "BUILT FOR THE VIEW",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "ff2843d4f9199db1795ec66f1039dfad",
+            "alt": "Drone view at golden hour: the freestanding pergola over the barbecue island, seat walls and Belgard pavers",
+            "caption": "FROM ABOVE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "cac8ebe9061e8a33a3e0251caf78f843",
+            "alt": "The custom barbecue island with pizza oven, refrigerator and stainless doors under the pergola",
+            "caption": "BARBECUE & PIZZA OVEN",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "16910694685943ab3085918576d12ffe",
+            "alt": "Rocking chairs around the fire pit on the paver patio, with the valley beyond",
+            "caption": "GATHER AROUND",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "2b7b3e19bd048fb27a58b59b8267a9e6",
+            "alt": "Seat wall with bullnose cap along the patio edge, looking out over the valley to the mountains",
+            "caption": "THE VIEW",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "4b2026091364821bed96b40b6cd6591c",
+            "alt": "Drone view over the pergola roof to the barbecue island and paver patio",
+            "caption": "THE PERGOLA",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "d9b463f48377fcd500b9334d88d77d6e",
+            "alt": "The pergola, barbecue island and planter on the open Belgard paver patio",
+            "caption": "ROOM TO ENTERTAIN",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "46e5aed370a9d4136edce3cb8612e096",
+            "alt": "The California room patio cover over the new doors, with the cedar hot tub and rocking chairs",
+            "caption": "CALIFORNIA ROOM & SPA",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "cf60bc209da2c1be3ef3c09ff59a70ce",
+            "alt": "The California room patio cover and the freestanding pergola",
+            "caption": "TWO PATIO COVERS",
+            "posterId": null
+          }
+        ]
+      }
+    ],
+    "next": {
+      "path": "/projects/brodeen-park-circle-valley-center/",
+      "label": "THE BRODEEN PROJECT →"
+    }
+  },
+  {
+    "key": "brodeen",
+    "path": "/projects/brodeen-park-circle-valley-center/",
+    "title": "Front & Backyard Design-Build in Park Circle, Valley Center | Brodeen Project",
+    "description": "Belgard retaining walls, a misted patio cover, barbecue island and hand-inlaid stone for erosion control. A full front- and backyard design-build in Park Circle, Valley Center.",
+    "h1": "The Brodeen Project",
+    "hero": {
+      "type": "image",
+      "id": "a17ceec5b680f28fdc5fe1d162fc5d0c",
+      "posterId": null,
+      "alt": "The Brodeen front yard: a curved Belgard retaining wall, turf, split-rail fence and cobble swale"
+    },
+    "kicker": "FEATURED PROJECT · THE BRODEEN PROJECT · PARK CIRCLE, VALLEY CENTER",
+    "headline": "Walls, shade & a cool mist.",
+    "meta": {
+      "PROPERTY": "New-construction home",
+      "SCOPE": "Full front & backyard design-build",
+      "SIGNATURE FEATURE": "Misted patio cover & retaining walls",
+      "MATERIALS": "Belgard walls, pavers & hand-inlaid stone",
+      "LOCATION": "Park Circle, Valley Center"
+    },
+    "story": "Bare dirt, front and back. Terraced Belgard walls, a barbecue island, a misted patio cover, turf, pavers and hand-inlaid stone.",
+    "scope": [
+      "Belgard retaining walls",
+      "Belgard paver patios & walks",
+      "Barbecue island",
+      "Patio cover with misting system",
+      "Shaded dining & seating areas",
+      "Synthetic turf lawns",
+      "Split-rail fence & lighted pillars",
+      "Hand-inlaid stone edge for parking & erosion control",
+      "Cobble swales & drainage to the street",
+      "Irrigation, lighting & planting"
+    ],
+    "testimonial": null,
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "THE STARTING POINT",
+        "title": "Day one: bare dirt.",
+        "body": "A brand-new home with nothing but graded soil, front and back, and the same views today.",
+        "media": [
+          {
+            "type": "image",
+            "id": "0652a8817fea5adb14a2b0ea6700325f",
+            "alt": "The bare, graded backyard before construction",
+            "caption": "BACKYARD · BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "7da433efaefdc18185b4b03ee2e236d7",
+            "alt": "The front yard before, with a sloped bed of bark and young plants",
+            "caption": "FRONT · BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "c2810020310c1859c3df2d76823f6f6b",
+            "alt": "The same backyard finished: turf, paver walk, gazebo and patio cover",
+            "caption": "BACKYARD · AFTER",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "a17ceec5b680f28fdc5fe1d162fc5d0c",
+            "alt": "The same front yard finished with a curved wall, turf and split-rail fence",
+            "caption": "FRONT · AFTER",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "THE PLAN",
+        "title": "Designed to the inch.",
+        "body": "Every wall, paver, swale, drain and plant was mapped before a shovel hit the ground.",
+        "media": [
+          {
+            "type": "image",
+            "id": "363a664c33ef5cbbedb166ca4efaba5f",
+            "alt": "Landscape plan for the Brodeen residence with field notes for drains",
+            "caption": "THE DESIGN PLAN",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "THE BUILD",
+        "title": "Walls first, then everything else.",
+        "body": "Trenching, Belgard walls, irrigation and drainage, then pavers and turf, built by our own crews.",
+        "media": [
+          {
+            "type": "image",
+            "id": "2dd3ab472c7223a111bc0a89d1d7e10d",
+            "alt": "Mini excavator trenching along the new backyard wall",
+            "caption": "TRENCHING",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "29aa20e3f8805cd003e2a2b3828c8e2e",
+            "alt": "Crew member backfilling behind a new Belgard wall",
+            "caption": "BELGARD WALLS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "e4b70fe0ff049785f025fd33368b1ec0",
+            "alt": "Mini excavator and Dingo moving gravel beside paver pallets",
+            "caption": "EQUIPMENT ON SITE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "e23d50f722f2383908dbb86d37998795",
+            "alt": "Belgard paver pads laid out on fabric before turf",
+            "caption": "PAVER PADS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "378dae20c17a2ca5a2d3f7d6f9e04205",
+            "alt": "The crew on the finished turf",
+            "caption": "THE CREW",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "kicker": "ON SITE",
+        "title": "The build, day by day.",
+        "body": "Grading the bare lot, raising the walls, hand-setting the stone and rolling out the backyard.",
+        "media": [
+          {
+            "type": "video",
+            "id": "0fdcd6fa76a2e010c83600945ece8e4d",
+            "alt": "The front wall and split-rail fence going in",
+            "caption": "WALLS & FENCE",
+            "posterId": "f9f28433649cfa53a0bbe35d8e6026b5"
+          },
+          {
+            "type": "video",
+            "id": "e7c0ec2acf7a78210a50c581639de05c",
+            "alt": "Walking the backyard turf, stepping pads and gazebo",
+            "caption": "THE BACKYARD",
+            "posterId": "0bdbbd01561a1b170b453d35a8058fe7"
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "kicker": "CURB APPEAL",
+        "title": "The front, terraced.",
+        "body": "A curved Belgard wall holds a raised lawn above a split-rail fence, lighted pillars and a hand-set cobble swale.",
+        "media": [
+          {
+            "type": "video",
+            "id": "6109790638e207c93d36bff17ca7e6c4",
+            "alt": "Drone flyover of the finished Brodeen front yard",
+            "caption": "FLYOVER",
+            "posterId": "65e59816794d1c20311da400e4c56dd3"
+          },
+          {
+            "type": "image",
+            "id": "1507e8a28849611762bcec97285d2b37",
+            "alt": "Drone view of the finished Brodeen front yard, wall and fence from the street",
+            "caption": "FROM ABOVE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "01bc8839a51387bab2b179a21466d40e",
+            "alt": "Belgard paver entry walk curving past turf and a decomposed granite path",
+            "caption": "THE ENTRY",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "0889d0fc80bda24d65adbb45fbd33d84",
+            "alt": "Paver entry landing looking out to the street",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "ca053d9b0b121517e3ca1995dc625a70",
+            "alt": "Planted bed with boulders, cobble edge and split-rail fence beside the turf",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "video",
+            "id": "4ab3e440c5137bf6032d8ff19ac6f4bd",
+            "alt": "Drone pass over the driveway, front yard and side yard",
+            "caption": "FROM ABOVE",
+            "posterId": "55984ffcb55cd4ab586d3c30f9198672"
+          }
+        ]
+      },
+      {
+        "num": "07",
+        "kicker": "OUR SIGNATURE · HAND-INLAID STONE",
+        "title": "Set by hand, stone by stone.",
+        "body": "Every stone along the street set by hand by our crew. A firm pull-off for cars, no more roadside erosion, and a finished edge.",
+        "media": [
+          {
+            "type": "image",
+            "id": "d34b5ba1b252bf43e5a919d6e6b3021b",
+            "alt": "Hand-inlaid stone along the curb beside the split-rail fence",
+            "caption": "PULL-OFF PARKING",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "06c18632e802f6d858cd178f6dcc40a1",
+            "alt": "Hand-inlaid stone edge with succulents and mulch",
+            "caption": "EROSION CONTROL",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "08",
+        "kicker": "THE BACKYARD",
+        "title": "Made for summer afternoons.",
+        "body": "Turf, Belgard paver patios and walks, a shaded dining area and a misted patio cover, all held by new retaining walls.",
+        "media": [
+          {
+            "type": "image",
+            "id": "c2810020310c1859c3df2d76823f6f6b",
+            "alt": "Turf lawn with paver walk, stepping pads, seating and patio cover",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "a19b4d92fadccc0aa2f88645dd8467c1",
+            "alt": "Shaded dining area on a curved paver patio beside the turf",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "fd7ceafe6b5166992b3c4928525a50e2",
+            "alt": "Low view across the paver patio to the planted retaining wall",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "3f142ee2cd2d77cbe9e898efb87c89ca",
+            "alt": "Aerial view of the finished property",
+            "caption": "FROM ABOVE",
+            "posterId": null
+          }
+        ]
+      }
+    ],
+    "next": {
+      "path": "/projects/walton-escondido/",
+      "label": "THE WALTON PROJECT →"
+    }
+  },
+  {
+    "key": "jacob",
+    "path": "/projects/jacob-park-circle-valley-center/",
+    "title": "Backyard Design-Build with Belgard Pavers in Park Circle, Valley Center | Jacob Project",
+    "description": "Belgard pavers, a rear patio cover, Baja Cresta boulders, Barkwood gravel and tipped terracotta pots. A full front, side and backyard design-build in Park Circle, Valley Center.",
+    "h1": "The Jacob Project",
+    "hero": {
+      "type": "image",
+      "id": "7ce4dab4a56304f6816ee47fb886c4b0",
+      "posterId": null,
+      "alt": "Aerial view of the Jacob backyard: Belgard paver patio, turf, patio cover and Belgard wall"
+    },
+    "kicker": "FEATURED PROJECT · THE JACOB PROJECT · PARK CIRCLE, VALLEY CENTER",
+    "headline": "Stone, clay & open sky.",
+    "meta": {
+      "PROPERTY": "New-construction home",
+      "SCOPE": "Full front, side & backyard design-build",
+      "BOULDERS": "Baja Cresta, Southwest Boulder",
+      "MATERIALS": "Belgard pavers & Barkwood ¾” gravel",
+      "LOCATION": "Park Circle, Valley Center"
+    },
+    "story": "Belgard pavers from the street to a shaded rear patio, Baja Cresta boulders in Barkwood gravel, and the homeowner’s own terracotta pots tipped on their sides, spilling river rock.",
+    "scope": [
+      "Belgard paver patio, walks & side yard",
+      "Belgard retaining wall & seat wall",
+      "Rear patio cover",
+      "Baja Cresta boulders from Southwest Boulder",
+      "Barkwood ¾” gravel",
+      "Tipped terracotta pots spilling river rock",
+      "Hand-inlaid stone along the street",
+      "Synthetic turf, front & back",
+      "Drip irrigation & drought-tolerant planting"
+    ],
+    "testimonial": null,
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "BEFORE & AFTER",
+        "title": "Same view, new life.",
+        "body": "The side yard and the back corner, before we started and today.",
+        "media": [
+          {
+            "type": "image",
+            "id": "e06c0738a6b2ba227587b9b8519ff9b1",
+            "alt": "The side yard before: bare dirt and weeds along a paver walk",
+            "caption": "SIDE YARD · BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "fa63d9340335dc8ee80b120ff0f0ff1f",
+            "alt": "The same side yard finished with layered planting and a Belgard walk",
+            "caption": "SIDE YARD · AFTER",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "320158c89eb6414325c2eda43a174e2b",
+            "alt": "The back corner before: bare dirt beside the new patio",
+            "caption": "BACK CORNER · BEFORE",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "b7b63be6c517808091b5c39a3a2273f7",
+            "alt": "The same corner finished: Baja Cresta boulders, laser-cut screens and Barkwood gravel",
+            "caption": "BACK CORNER · AFTER",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "FROM ABOVE",
+        "title": "The whole property.",
+        "body": "Front, side and back, tied together with Belgard pavers, turf and stone.",
+        "media": [
+          {
+            "type": "image",
+            "id": "30171c6ba782f50c595a571d29c45714",
+            "alt": "Top-down drone view of the front yard, side yard and back",
+            "caption": "",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "IN MOTION",
+        "title": "From the air.",
+        "body": "Rising over the front yard, gliding across the roof to the backyard, and our crew putting on the finishing touches.",
+        "media": [
+          {
+            "type": "video",
+            "id": "9b5d9ce3f5d0b469601b59e7c806612d",
+            "alt": "Drone rising over the finished front yard",
+            "caption": "THE REVEAL",
+            "posterId": "73cc3ffe3b84f274f1cd23d8b3a90cfc"
+          },
+          {
+            "type": "video",
+            "id": "05d3519028008e93c016c3263f58898d",
+            "alt": "Overhead view of the crew finishing the front yard",
+            "caption": "THE CREW AT WORK",
+            "posterId": "c78fa1bed44434fb6fb7b262bed33ced"
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "kicker": "THE BUILD",
+        "title": "Placed by hand.",
+        "body": "Baja Cresta boulders delivered, rolled in and set by our crew, then finished stone by stone.",
+        "media": [
+          {
+            "type": "image",
+            "id": "58adafb3ba8fdfc56039dc8cf4f4881e",
+            "alt": "Baja Cresta boulders delivered to the front yard",
+            "caption": "BAJA CRESTA BOULDERS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "5641cd53e9cde1238fe925f94c4e80bd",
+            "alt": "Crew rolling a boulder across the new patio on a dolly",
+            "caption": "SETTING BOULDERS",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "kicker": "THE FRONT",
+        "title": "Curves, stone & color.",
+        "body": "A curved Belgard walk, turf, river-rock swales and boulders, finished with hand-inlaid stone at the curb.",
+        "media": [
+          {
+            "type": "image",
+            "id": "22109bbd4878b70a86fe928d08199376",
+            "alt": "River-rock swale curving between turf lawns with a boulder",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "9b5a16e28a31fceb2080a48d117c84ad",
+            "alt": "Boulder set in river rock beside the turf",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "f49943357f62a6d328922faa018d9baa",
+            "alt": "Planting bed in gravel with agave, cactus and grasses",
+            "caption": "",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "06",
+        "kicker": "THE SIGNATURE",
+        "title": "Pots that spill, boulders that glow.",
+        "body": "The homeowner’s terracotta pots, tipped over with river rock pouring out, beside Baja Cresta boulders in Barkwood ¾” gravel.",
+        "media": [
+          {
+            "type": "image",
+            "id": "f89113a8956df47e87e222980a1a3750",
+            "alt": "Tipped terracotta pots and a boulder along the path to the patio cover",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "cc44a6695ef8408f9a7ac27d208a6dd2",
+            "alt": "A tipped terracotta pot spilling river rock along the house",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "9134865feaaea1d3c68ea2afa5a38841",
+            "alt": "Olive tree, Baja Cresta boulder and a tall terracotta urn",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "7faf480a0c07393fba215d3256d97f09",
+            "alt": "Laser-cut screens, planters and Baja Cresta boulders in Barkwood gravel",
+            "caption": "",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "07",
+        "kicker": "THE BACKYARD",
+        "title": "Made for long afternoons.",
+        "body": "A Belgard paver patio and seat wall, turf, a rear patio cover and room for the whole family.",
+        "media": [
+          {
+            "type": "image",
+            "id": "68b153bc8a77d40b9791d194ebc1697a",
+            "alt": "Curved Belgard walk leading to the rear patio cover",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "7085c7e146513247a890e0ce1f64506b",
+            "alt": "Lounge seating beside the Belgard seat wall",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "2ff5576acaa207fcda20fbc4fdb17e33",
+            "alt": "Dining table on the Belgard patio with views to the hills",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "4b41a7fdf989442cf5943c11e7b8ef2f",
+            "alt": "Low view across a Baja Cresta boulder to the turf and patio",
+            "caption": "",
+            "posterId": null
+          }
+        ]
+      }
+    ],
+    "next": {
+      "path": "/projects/true-valley-center/",
+      "label": "THE TRUE PROJECT →"
+    }
+  },
+  {
+    "key": "true",
+    "path": "/projects/true-valley-center/",
+    "title": "Front Yard Dry Stream Bed & Boulder Landscape in Valley Center | True Project",
+    "description": "A Mammoth-inspired front yard in Valley Center: a dry stream bed and large boulders in place of a retaining wall, flagstone paths, matching entry columns, a split-rail fence and low-water planting.",
+    "h1": "The True Project",
+    "hero": {
+      "type": "image",
+      "id": "741cbffbd90723e76dcc19c9a534ec6a",
+      "posterId": null,
+      "alt": "The finished True front yard: a Mammoth-inspired dry stream bed with boulders and drought-tolerant planting"
+    },
+    "kicker": "FEATURED PROJECT · THE TRUE PROJECT · VALLEY CENTER",
+    "headline": "A little Mammoth in Valley Center.",
+    "meta": {
+      "PROPERTY": "First home, new construction",
+      "SCOPE": "Front yard design-build",
+      "INSPIRATION": "Mammoth, California",
+      "SIGNATURE FEATURE": "Dry stream bed in place of a wall",
+      "LOCATION": "Valley Center"
+    },
+    "story": "A young couple who loved Mammoth. Everyone else bid a retaining wall. We built a dry stream bed and boulders instead: the mountain look, without the cost of a wall.",
+    "scope": [
+      "Dry stream bed instead of a retaining wall",
+      "Large natural boulders",
+      "Flagstone pathways",
+      "Entry columns matching the home’s stone veneer",
+      "Split-rail fence to match the community",
+      "DG trails with flagstone for the kids",
+      "Hand-inlaid stone edging",
+      "Drought-tolerant, low-water planting",
+      "Drip irrigation"
+    ],
+    "testimonial": null,
+    "stages": [
+      {
+        "num": "01",
+        "kicker": "THE STARTING POINT",
+        "title": "A slope begging for a wall.",
+        "body": "A sloped front yard of bark and patchy groundcover, the kind most contractors would hold back with block.",
+        "media": [
+          {
+            "type": "image",
+            "id": "462497333d7434feafcc7f45f523767f",
+            "alt": "The True home before: a sloped front yard of bark and sparse planting",
+            "caption": "BEFORE",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "kicker": "THE BUILD",
+        "title": "Boulders by the truckload.",
+        "body": "Boulders craned in off the truck, set by excavator and grapple, and the stream bed carved into the slope.",
+        "media": [
+          {
+            "type": "image",
+            "id": "75da51a980329aa8e38cc39897137ff8",
+            "alt": "Boulders delivered by crane truck while the crew grades",
+            "caption": "DELIVERY",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "b827999b4136ab5aa168698154c61366",
+            "alt": "Excavator carving the dry stream bed",
+            "caption": "THE STREAM BED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "b2529a07b6e5f30502509721fd3b9de7",
+            "alt": "An entry column clad to match the home’s stone veneer",
+            "caption": "MATCHED VENEER",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "kicker": "THE FINISHED YARD",
+        "title": "Built for exploring.",
+        "body": "A winding stream bed, DG trails and flagstone paths through low-water planting, framed by a split-rail fence and matching stone columns.",
+        "media": [
+          {
+            "type": "image",
+            "id": "720ff7e193bc17c732095ed383bf4734",
+            "alt": "The finished front yard: dry stream bed, boulders, DG path and split-rail fence",
+            "caption": "",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "741cbffbd90723e76dcc19c9a534ec6a",
+            "alt": "The dry stream bed of river rock and boulders, planted and mature",
+            "caption": "DRY STREAM BED",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "aace9bad35163f359cdb538d592f69b9",
+            "alt": "Flagstone path leading from the driveway past the entry columns",
+            "caption": "FLAGSTONE PATHS",
+            "posterId": null
+          },
+          {
+            "type": "image",
+            "id": "93ef37fe54c8ec36101ee1750f1afbe0",
+            "alt": "Stone-veneer entry columns, flagstone and split-rail fence",
+            "caption": "ENTRY COLUMNS",
+            "posterId": null
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "kicker": "IN MOTION",
+        "title": "Boulders in, stone by hand.",
+        "body": "Boulders craned off the truck and set by excavator, hand-inlaid stone along the curb, and the split-rail fence going in.",
+        "media": [
+          {
+            "type": "video",
+            "id": "d9eafd210cce0652c7792d1d213f5550",
+            "alt": "Boulders lifted off the truck by crane",
+            "caption": "CRANE DELIVERY",
+            "posterId": "233758f2271ecb4e315dc5399076a512"
+          },
+          {
+            "type": "video",
+            "id": "1e751403790f2d6802f26284258b133a",
+            "alt": "Crew hand-setting inlaid stone along the curb",
+            "caption": "HAND-INLAID STONE",
+            "posterId": "80995ff95cfe1d273df477823df24713"
+          },
+          {
+            "type": "video",
+            "id": "57c5ef299c56e78ce902f9bb092b4a8e",
+            "alt": "Walking the finished front yard from the stream bed to the street",
+            "caption": "THE FINISHED YARD",
+            "posterId": "55f6322a42672b6ce47de9894b38060e"
+          }
+        ]
+      }
+    ],
+    "next": {
+      "path": "/projects/walton-escondido/",
+      "label": "THE WALTON PROJECT →"
+    }
+  }
+]

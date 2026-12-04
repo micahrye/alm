@@ -1,0 +1,259 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+
+  --color-ink: #12160f;
+  --color-forest: #1b2118;
+  --color-forest-2: #232b20;
+  --color-cream: #f2eee6;
+  --color-cream-2: #f7f3ea;
+  --color-gold: #c2a36b;
+  --color-gold-deep: #8a6d3b;
+  --color-gold-ink: #6b5b3e;
+  --color-sage: #9aa090;
+  --color-line: #2a3227;
+  --color-line-2: #3a4535;
+  --color-line-cream: #cfc6b4;
+  --color-body: #cfc8ba;
+  --color-body-dark: #4f4a3f;
+
+  --animate-accordion-down: accordion-down 0.25s ease-out;
+  --animate-accordion-up: accordion-up 0.25s ease-out;
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+:root {
+  --background: #12160f;
+  --foreground: #f2eee6;
+  --radius: 0px;
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #c2a36b;
+  color: #12160f;
+}
+
+:focus-visible {
+  outline: 2px solid #c2a36b;
+  outline-offset: 3px;
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+.kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.42em;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.balance {
+  text-wrap: balance;
+}
+
+/* Buttons
+   Kept in the components layer so Tailwind utilities (hidden, w-full, etc.)
+   can override them. An unlayered .btn would beat the utilities layer. */
+@layer components {
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 52px;
+  padding: 0 1.6rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+  cursor: pointer;
+}
+
+.btn-gold {
+  background: #c2a36b;
+  color: #12160f;
+  border-color: #c2a36b;
+}
+.btn-gold:hover {
+  background: #d4b881;
+  border-color: #d4b881;
+}
+
+.btn-outline {
+  border-color: rgba(242, 238, 230, 0.45);
+  color: #f2eee6;
+}
+.btn-outline:hover {
+  background: #f2eee6;
+  color: #12160f;
+  border-color: #f2eee6;
+}
+
+.btn-dark {
+  background: #12160f;
+  color: #f2eee6;
+  border-color: #12160f;
+}
+.btn-dark:hover {
+  background: #2a3227;
+  border-color: #2a3227;
+}
+
+.btn-outline-dark {
+  border-color: #7e7564;
+  color: #12160f;
+}
+.btn-outline-dark:hover {
+  background: #12160f;
+  color: #f2eee6;
+  border-color: #12160f;
+}
+}
+
+/* Links */
+.link-underline {
+  text-decoration: none;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size 0.3s ease;
+}
+.link-underline:hover {
+  background-size: 100% 1px;
+}
+
+/* Media */
+.zoom img,
+.zoom video {
+  transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.zoom:hover img,
+.zoom:hover video {
+  transform: scale(1.035);
+}
+
+/* Entrance animation (CSS only, respects reduced motion) */
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .rise-2 {
+    animation-delay: 0.12s;
+  }
+  .rise-3 {
+    animation-delay: 0.24s;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hide scrollbar on horizontal rails */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Before/after comparison slider */
+.ba-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: ew-resize;
+}
+.ba-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 44px;
+  height: 100%;
+  background: transparent;
+  cursor: ew-resize;
+}
+.ba-range::-moz-range-thumb {
+  width: 44px;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  cursor: ew-resize;
+}
+
+/* Rich text from content modules */
+.prose-brand p {
+  margin: 0 0 1.25em;
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--color-body);
+}
+.prose-brand-light p {
+  margin: 0 0 1.25em;
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  color: var(--color-body-dark);
+}
+
+/* Print */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

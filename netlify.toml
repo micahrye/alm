@@ -1,0 +1,226 @@
+[build]
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# ---------------------------------------------------------------------------
+# Legacy URL preservation
+# ---------------------------------------------------------------------------
+
+[[redirects]]
+  from = "/Main.dc.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Main.dc.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-Retreat.dc.html"
+  to = "/projects/walton-escondido/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-Retreat.dc.html"
+  to = "/projects/walton-escondido/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-Pool.dc.html"
+  to = "/projects/spala-escondido/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-Pool.dc.html"
+  to = "/projects/spala-escondido/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-Palmer.dc.html"
+  to = "/projects/palmer-dixon-trail-escondido/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-Palmer.dc.html"
+  to = "/projects/palmer-dixon-trail-escondido/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-Gantz.dc.html"
+  to = "/projects/gantz-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-Gantz.dc.html"
+  to = "/projects/gantz-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-Brodeen.dc.html"
+  to = "/projects/brodeen-park-circle-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-Brodeen.dc.html"
+  to = "/projects/brodeen-park-circle-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-Jacob.dc.html"
+  to = "/projects/jacob-park-circle-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-Jacob.dc.html"
+  to = "/projects/jacob-park-circle-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/Project-True.dc.html"
+  to = "/projects/true-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Project-True.dc.html"
+  to = "/projects/true-valley-center/"
+  status = 301
+
+[[redirects]]
+  from = "/Design-Center.dc.html"
+  to = "/design-center/"
+  status = 301
+
+[[redirects]]
+  from = "/pages/Design-Center.dc.html"
+  to = "/design-center/"
+  status = 301
+
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/portfolio/*"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/services-store"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/services-store/*"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/team-2-2-1"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/appointments"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/about/"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact/"
+  status = 301
+
+[[redirects]]
+  from = "/gallery"
+  to = "/gallery/"
+  status = 301
+
+[[redirects]]
+  from = "/reviews"
+  to = "/reviews/"
+  status = 301
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq/"
+  status = 301
+
+[[redirects]]
+  from = "/process"
+  to = "/process/"
+  status = 301
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy/"
+  status = 301
+
+[[redirects]]
+  from = "/projects"
+  to = "/projects/"
+  status = 301
+
+[[redirects]]
+  from = "/services"
+  to = "/services/"
+  status = 301
+
+[[redirects]]
+  from = "/design-center"
+  to = "/design-center/"
+  status = 301
+
+# Same-origin form endpoint. The function also declares config.path; this
+# rewrite is a fallback if the function path is not registered.
+[[redirects]]
+  from = "/api/inquiry"
+  to = "/.netlify/functions/inquiry"
+  status = 200
+  force = true
+
+# ---------------------------------------------------------------------------
+# Headers
+# ---------------------------------------------------------------------------
+
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/media/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
